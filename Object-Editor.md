@@ -1,1 +1,0 @@
-Object Editor is a visual editor which allows to edit any properties of any class. The main idea is to minimize the code and to possible simplify the editing and displaying of a class instance.
